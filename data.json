@@ -1,3 +1,4 @@
+
 {
   "theme": {
     "background": "#100b19",
@@ -41,16 +42,52 @@
   },
   "accounts": [
     {
-      "platform": "github",
-      "name": "GitHub",
-      "username": "@yusacoder",
+      "platform": "youtube",
+      "name": "YouTube",
+      "username": "@user_1716-e7w",
       "avatarUrl": "",
-      "icon": "github",
-      "description": "Projeler ve açık kaynak çalışmalarım.",
-      "url": "https://github.com/yusacoder",
+      "icon": "youtube",
+      "description": "YouTube kanalım ve videolarım.",
+      "url": "https://www.youtube.com/@user_1716-e7w",
       "verified": false,
       "visible": true,
       "order": 1
+    },
+    {
+      "platform": "tiktok",
+      "name": "TikTok",
+      "username": "@poktilol",
+      "avatarUrl": "",
+      "icon": "tiktok",
+      "description": "TikTok içeriklerim ve paylaşımlarım.",
+      "url": "https://www.tiktok.com/@poktilol",
+      "verified": false,
+      "visible": true,
+      "order": 2
+    },
+    {
+      "platform": "whatsapp",
+      "name": "WhatsApp Kanalı",
+      "username": "Senpaii TR",
+      "avatarUrl": "",
+      "icon": "whatsapp",
+      "description": "Duyurular ve güncel paylaşımlar.",
+      "url": "https://whatsapp.com/channel/0029Vb9JrXSCcW4jXOR6jX1S",
+      "verified": false,
+      "visible": true,
+      "order": 3
+    },
+    {
+      "platform": "instagram",
+      "name": "Instagram",
+      "username": "@senpaiitr",
+      "avatarUrl": "",
+      "icon": "instagram",
+      "description": "Instagram profilim ve güncel paylaşımlarım.",
+      "url": "https://www.instagram.com/senpaiitr",
+      "verified": false,
+      "visible": true,
+      "order": 4
     }
   ],
   "general": {
