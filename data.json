@@ -12,8 +12,8 @@
     "border": "#3A2A4B"
   },
   "background": {
-    "image": "",
-    "blur": 0,
+    "image": "https://i.pinimg.com/736x/41/f6/36/41f6362d8e889ea99c86a1db05207fb4.jpg",
+    "blur": 5,
     "shade": 0.18,
     "zoom": 1.04,
     "positionX": 50,
