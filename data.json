@@ -31,7 +31,7 @@
       "enabled": true,
       "color": "#A78BFA"
     },
-    "tag": "Dijital kimlik"
+    "tag": ""
   },
   "introCard": {
     "enabled": true,
@@ -60,9 +60,9 @@
     "brandNameJp": "センパイTR",
     "footerText": "Özenle ve merakla yapıldı.",
     "poweredBy": {
-      "enabled": false,
-      "label": "Powered by",
-      "url": ""
+      "enabled": true,
+      "label": "Powered by Eternal Production",
+      "url": "https://eternalproduction.net"
     },
     "welcomeText": "Hoş geldin, bağlantıların burada.",
     "accountsPageTitle": "Hesaplar",
@@ -83,4 +83,3 @@
     }
   }
 }
-
