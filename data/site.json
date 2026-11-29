@@ -1,0 +1,46 @@
+{
+  "name": "SENPAİİTR",
+  "status": "Yeni şeyler üretiyor",
+  "theme": {
+    "background": "#100b19",
+    "surface": "#1d142b",
+    "text": "#faf8ff",
+    "muted": "#aaa2b8",
+    "accent": "#b58aff",
+    "accentBright": "#d3b9ff",
+    "border": "#3a2a4b"
+  },
+  "background": {
+    "image": "",
+    "blur": 0,
+    "saturation": 1.15,
+    "shade": 0.12,
+    "positionX": "50%",
+    "positionY": "50%",
+    "zoom": 1.04
+  },
+  "profile": {
+    "name": "SENPAİİTR",
+    "username": "@senpaiitr",
+    "eyebrow": "DİJİTAL KİMLİK",
+    "description": "Teknoloji, tasarım ve dijital dünyaya dair üretimler. Buradan tüm bağlantılarıma ulaşabilirsin.",
+    "bio": "Merak et. Üret. Paylaş.",
+    "avatar": "",
+    "avatarFallback": "S",
+    "verified": false
+  },
+  "discover": {
+    "title": "Benimle bağlantıda kal",
+    "description": "Aktif olduğum platformları keşfet",
+    "url": "#accounts"
+  },
+  "accounts": {
+    "title": "Diğer hesaplarım",
+    "description": "Projeleri, notları ve güncel paylaşımları takip et.",
+    "items": [
+      { "name": "GitHub", "username": "@yusacoder", "url": "https://github.com/yusacoder", "icon": "github" }
+    ]
+  },
+  "footer": "Özenle, merakla ve biraz morla yapıldı."
+}
+
