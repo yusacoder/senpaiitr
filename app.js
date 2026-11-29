@@ -48,6 +48,15 @@ function setBackground(background = {}) {
   };
   const imageUrl = safeUrl(background.image);
   root.style.setProperty('--bg-image', imageUrl ? `url(${JSON.stringify(imageUrl)})` : 'none');
+  if (imageUrl) {
+    const probe = new Image();
+    probe.referrerPolicy = 'no-referrer';
+    probe.addEventListener('error', () => {
+      console.warn('Arka plan görseli yüklenemedi:', imageUrl);
+      root.style.setProperty('--bg-image', 'none');
+    }, { once: true });
+    probe.src = imageUrl;
+  }
   root.style.setProperty('--bg-blur', `${bound(background.blur, 0, 0, 50)}px`);
   root.style.setProperty('--bg-shade', String(bound(background.shade, 0, 0, 1)));
   root.style.setProperty('--bg-saturation', String(bound(background.saturation, 1, 0, 2)));
@@ -92,6 +101,7 @@ function makeAccountCard(account, labels) {
   if (avatarUrl) {
     const avatar = document.createElement('img');
     avatar.className = 'account-avatar';
+    avatar.referrerPolicy = 'no-referrer';
     avatar.src = avatarUrl;
     avatar.alt = '';
     avatar.loading = 'lazy';
@@ -185,7 +195,9 @@ function renderProfile(site) {
   const general = site.general || {};
   const brand = general.brandName || '';
   setText('[data-brand-name]', brand);
-  setText('[data-brand-mark]', general.brandMark || brand.trim().charAt(0));
+  const brandJp = $('[data-brand-jp]');
+  brandJp.textContent = general.brandNameJp || '';
+  brandJp.hidden = !general.brandNameJp;
   setText('[data-profile-name]', profile.name);
   setText('[data-profile-username]', profile.username);
   setText('[data-profile-bio]', profile.bio);
@@ -206,11 +218,11 @@ function renderProfile(site) {
   const avatarUrl = safeUrl(profile.photoUrl);
   const avatar = $('[data-avatar]');
   if (avatarUrl) {
-    avatar.src = avatarUrl;
+    avatar.addEventListener('error', () => { avatar.hidden = true; fallback.hidden = false; }, { once: true });
     avatar.alt = `${profile.name || brand} ${general.labels?.profilePhoto || ''}`.trim();
     avatar.hidden = false;
     fallback.hidden = true;
-    avatar.addEventListener('error', () => { avatar.hidden = true; fallback.hidden = false; }, { once: true });
+    avatar.src = avatarUrl;
   }
   $('[data-avatar-wrap]')?.classList.toggle('has-frame', profile.avatarFrame?.enabled === true);
   if (typeof profile.avatarFrame?.color === 'string' && /^#[\da-f]{3,8}$/i.test(profile.avatarFrame.color)) {
@@ -265,12 +277,15 @@ async function init() {
     setupNavigation(general);
   } catch (error) {
     console.error(error);
-    const empty = $('[data-account-list]');
-    if (empty) {
-      empty.replaceChildren();
+    const list = $('[data-account-list]');
+    if (list) {
+      list.replaceChildren();
       const message = document.createElement('p');
-      empty.hidden = true;
+      message.className = 'empty-state';
+      message.textContent = 'İçerik yüklenemedi. Siteyi bir web sunucusu üzerinden aç (file:// çalışmaz).';
+      list.append(message);
     }
+    setPage(location.hash.slice(1), {}, { updateHistory: false });
   }
 }
 
