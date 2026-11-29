@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#100b19" />
-    <meta name="description" content="SENPAİİTR — üretim, teknoloji ve topluluk." />
-    <title>SENPAİİTR — bağlantıların burada</title>
+    <meta name="description" content="" />
+    <title></title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -19,55 +19,63 @@
 
     <div class="page-shell">
       <header class="topbar">
-        <a class="wordmark" href="#home" aria-label="SENPAİİTR ana sayfa">
-          <span class="wordmark-glyph" aria-hidden="true">S<span>.</span></span>
-          <span class="wordmark-name" data-site-name>SENPAİİTR</span>
+        <a class="wordmark" href="#home" data-brand-link>
+          <span class="wordmark-glyph" data-brand-mark aria-hidden="true"></span>
+          <span class="wordmark-name" data-brand-name></span>
         </a>
-        <div class="topbar-note"><span class="status-dot"></span><span data-status>Çevrim içi</span></div>
       </header>
 
-      <main id="home">
-        <section class="hero" aria-labelledby="profile-name">
+      <main>
+        <section id="home-view" class="view hero" aria-labelledby="profile-name">
           <div class="hero-orbit orbit-one" aria-hidden="true"></div>
           <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <p class="welcome-heading" data-welcome></p>
           <div class="profile-card">
-            <div class="avatar-wrap">
+            <div class="avatar-wrap" data-avatar-wrap>
               <img class="avatar" data-avatar alt="" hidden />
-              <div class="avatar-fallback" data-avatar-fallback aria-hidden="true">S</div>
-              <span class="verified-mark" data-verified aria-label="Doğrulanmış profil" hidden>✓</span>
+              <div class="avatar-fallback" data-avatar-fallback aria-hidden="true"></div>
             </div>
-            <p class="eyebrow"><span class="eyebrow-line"></span><span data-eyebrow>DİJİTAL KİMLİK</span><span class="eyebrow-line"></span></p>
-            <h1 id="profile-name" class="profile-name" data-display-name>SENPAİİTR</h1>
-            <p class="profile-username" data-username>@senpaiitr</p>
-            <p class="profile-description" data-description>Teknoloji, tasarım ve dijital dünyaya dair üretimler. Buradan tüm bağlantılarıma ulaşabilirsin.</p>
-            <a class="discover-link" href="#accounts" data-discover-link>
+            <p class="profile-tag" data-profile-tag hidden></p>
+            <h1 id="profile-name" class="profile-name-row">
+              <span class="profile-name" data-profile-name></span>
+              <span class="verified-mark" data-profile-verified hidden></span>
+            </h1>
+            <p class="profile-username" data-profile-username></p>
+            <p class="profile-bio" data-profile-bio></p>
+            <a class="discover-link" data-intro-card hidden>
               <span class="discover-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="discover-copy"><strong data-discover-title>Benimle bağlantıda kal</strong><span data-discover-description>Aktif olduğum platformları keşfet</span></span>
-              <span class="discover-arrow" aria-hidden="true">↘</span>
+              <span class="discover-copy"><strong data-intro-title></strong><span data-intro-description></span></span>
+              <span class="discover-arrow" aria-hidden="true">↗</span>
             </a>
-            <div class="profile-meta"><span class="meta-star" aria-hidden="true">✳</span><span data-bio>Merak et. Üret. Paylaş.</span></div>
           </div>
-
-          <div class="side-note side-note-left" aria-hidden="true"><span>01 / CONNECT</span><span class="side-note-rule"></span></div>
-          <div class="side-note side-note-right" aria-hidden="true"><span>EST. 2024</span><span class="side-note-rule"></span></div>
         </section>
 
-        <section id="accounts" class="accounts-section" aria-labelledby="accounts-title">
+        <section id="accounts-view" class="view accounts-section" aria-labelledby="accounts-title" hidden>
           <div class="section-heading">
-            <div><p class="section-kicker"><span>02</span> / SOSYAL AĞLAR</p><h2 id="accounts-title" data-accounts-title>Diğer hesaplarım<span>.</span></h2></div>
-            <p class="section-description" data-accounts-description>Projeleri, notları ve güncel paylaşımları takip et.</p>
+            <div><p class="section-kicker" data-accounts-kicker></p><h1 id="accounts-title" data-accounts-title></h1></div>
+            <p class="section-description" data-accounts-description></p>
           </div>
           <div class="account-grid" data-account-list></div>
         </section>
       </main>
 
       <footer class="site-footer">
-        <a class="footer-brand" href="#home" data-site-name>SENPAİİTR<span>®</span></a>
-        <p data-footer-text>Özenle, merakla ve biraz morla yapıldı.</p>
-        <a class="back-top" href="#home">YUKARI <span aria-hidden="true">↑</span></a>
+        <a class="footer-brand" href="#home" data-footer-brand></a>
+        <p data-footer-text></p>
+        <a class="powered-by" data-powered-by hidden></a>
       </footer>
     </div>
-    <noscript>Bu sayfanın profil bilgilerini gösterebilmesi için JavaScript’i etkinleştir.</noscript>
+
+    <nav class="bottom-nav" data-bottom-nav aria-label="">
+      <a class="nav-item" data-page-target="home" href="#home" aria-current="page">
+        <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="nav-label" data-home-label></span>
+      </a>
+      <a class="nav-item" data-page-target="accounts" href="#accounts">
+        <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="nav-label" data-accounts-label></span>
+      </a>
+    </nav>
   </body>
 </html>
 
