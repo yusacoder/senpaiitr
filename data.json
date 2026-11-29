@@ -1,0 +1,86 @@
+{
+  "theme": {
+    "background": "#100b19",
+    "surface": "#1d142b",
+    "white": "#FFFFFF",
+    "text": "#FAF8FF",
+    "muted": "#AAA2B8",
+    "accent": "#8B5CF6",
+    "accentLight": "#A78BFA",
+    "verified": "#3B82F6",
+    "avatarFrame": "#A78BFA",
+    "border": "#3A2A4B"
+  },
+  "background": {
+    "image": "",
+    "blur": 0,
+    "shade": 0.18,
+    "zoom": 1.04,
+    "positionX": 50,
+    "positionY": 50,
+    "saturation": 1.05
+  },
+  "profile": {
+    "photoUrl": "",
+    "avatarFallback": "S",
+    "name": "Senpaii TR",
+    "username": "@senpaiitr",
+    "bio": "Teknoloji, tasarım ve dijital dünyaya dair üretimler. Buradan tüm bağlantılarıma ulaşabilirsin.",
+    "verified": false,
+    "avatarFrame": {
+      "enabled": true,
+      "color": "#A78BFA"
+    },
+    "tag": "Dijital kimlik"
+  },
+  "introCard": {
+    "enabled": true,
+    "title": "Benimle bağlantıda kal",
+    "description": "Aktif olduğum platformları ve projeleri keşfet.",
+    "url": "#accounts"
+  },
+  "accounts": [
+    {
+      "platform": "github",
+      "name": "GitHub",
+      "username": "@yusacoder",
+      "avatarUrl": "",
+      "icon": "github",
+      "description": "Projeler ve açık kaynak çalışmalarım.",
+      "url": "https://github.com/yusacoder",
+      "verified": false,
+      "visible": true,
+      "order": 1
+    }
+  ],
+  "general": {
+    "siteTitle": "Senpaii TR — tüm bağlantılarım",
+    "metaDescription": "Senpaii TR profilini ve sosyal hesaplarını keşfet.",
+    "brandName": "Senpaii TR",
+    "brandMark": "S",
+    "footerText": "Özenle ve merakla yapıldı.",
+    "poweredBy": {
+      "enabled": false,
+      "label": "Powered by",
+      "url": ""
+    },
+    "welcomeText": "Hoş geldin, bağlantıların burada.",
+    "accountsPageTitle": "Hesaplar",
+    "accountsPageDescription": "Beni farklı platformlarda takip et ve projelerimi keşfet.",
+    "accountsPageKicker": "SOSYAL AĞLAR",
+    "emptyAccountsText": "Şimdilik gösterilecek hesap bulunmuyor.",
+    "animationsEnabled": true,
+    "navigation": {
+      "home": "Ana Sayfa",
+      "accounts": "Hesaplar",
+      "ariaLabel": "Sayfa gezintisi"
+    },
+    "labels": {
+      "profilePhoto": "profil fotoğrafı",
+      "profileBadge": "Profil rozeti",
+      "accountBadge": "Hesap rozeti",
+      "openAccount": "bağlantısını yeni sekmede aç"
+    }
+  }
+}
+
