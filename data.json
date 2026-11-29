@@ -21,7 +21,7 @@
     "saturation": 1.05
   },
   "profile": {
-    "photoUrl": "senpaiippp.jpg",
+    "photoUrl": "senpaiipp.jpg",
     "avatarFallback": "S",
     "name": "Senpaii TR",
     "username": "@senpaiitr",
@@ -56,8 +56,8 @@
   "general": {
     "siteTitle": "Senpaii TR — tüm bağlantılarım",
     "metaDescription": "Senpaii TR profilini ve sosyal hesaplarını keşfet.",
-    "brandName": "Senpaii TR",
-    "brandMark": "S",
+    "brandName": "senpaiitr",
+    "brandNameJp": "センパイTR",
     "footerText": "Özenle ve merakla yapıldı.",
     "poweredBy": {
       "enabled": false,
